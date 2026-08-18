@@ -1,0 +1,39 @@
+name: MSkyBlock
+description: $description
+prefix: MSkyBlock
+version: '${version}'
+
+main: de.merlinhose.mskyblock.MSkyBlock
+api-version: '26.2'
+load: POSTWORLD
+
+authors: [ MerlinHose ]
+website: https://github.com/MerlinHose/Minecraft
+
+commands:
+  island:
+    description: Verwaltet deine SkyBlock-Insel
+    usage: /island <create|visit|delete>
+    aliases:
+      - is
+
+permissions:
+  mskyblock.island.create:
+    description: Erlaubt das Erstellen einer Insel
+    default: true
+
+  mskyblock.island.visit:
+    description: Erlaubt das Besuchen anderer Inseln
+    default: true
+
+  mskyblock.island.delete:
+    description: Erlaubt das Löschen der eigenen Insel
+    default: true
+
+  mskyblock.island:
+    description: Alle normalen Island-Rechte
+    default: true
+    children:
+      mskyblock.island.create: true
+      mskyblock.island.visit: true
+      mskyblock.island.delete: true

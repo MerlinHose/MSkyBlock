@@ -1,0 +1,14 @@
+world:
+  name: mskyblock
+  fallback-world: world
+
+grid:
+  spacing: 512
+  columns: 100
+  island-y: 100
+
+island:
+  starter-radius: 4
+  delete-radius: 32
+  delete-blocks-per-tick: 12000
+  delete-confirm-seconds: 30

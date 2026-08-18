@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="MSkyBlock">
+    <output-path>$PROJECT_DIR$/../server/26.2/plugins</output-path>
+    <root id="archive" name="MSkyBlock.jar">
+      <element id="module-output" name="MSkyBlock.main" />
+      <element id="module-source" name="MSkyBlock.main" />
+    </root>
+  </artifact>
+</component>
